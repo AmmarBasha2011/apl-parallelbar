@@ -1,20 +1,20 @@
 {
-  "name": "parallelbar",
-  "package": "parallelbar",
-  "version": "1.0.0",
-  "title": "مكتبة parallelbar — مكتبة parallelbar للغة APL للغة APL",
-  "description": "مكتبة parallelbar للغة APL. كلمات عربية للغة APL تلف حزمة parallelbar.",
-  "entry": "parallelbar_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "parallelbar"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "parallelbar"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-parallelbar"
+ "name": "parallelbar",
+ "package": "parallelbar",
+ "version": "1.0.0",
+ "title": "مكتبة parallelbar للغة APL",
+ "description": "مكتبة parallelbar للغة APL. كلمات عربية للغة APL تلف حزمة parallelbar.",
+ "entry": "parallelbar_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "parallelbar"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "parallelbar"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-parallelbar"
 }
