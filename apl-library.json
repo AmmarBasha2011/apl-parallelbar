@@ -3,7 +3,7 @@
  "package": "parallelbar",
  "version": "1.0.0",
  "title": "مكتبة parallelbar للغة APL",
- "description": "مكتبة parallelbar للغة APL. كلمات عربية للغة APL تلف حزمة parallelbar.",
+ "description": "معالجة متوازية مع أشرطة تقدّم بأسماء عربية: العمّال والتقدّم والأدوات.",
  "entry": "parallelbar_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
