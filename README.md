@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة parallelbar للغة APL
 
 مكتبة parallelbar للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `parallelbar`.
